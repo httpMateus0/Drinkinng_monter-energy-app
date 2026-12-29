@@ -1,0 +1,6 @@
+{
+  "name": "Monster Energy",
+  "description": "Catálogo de energéticos, novidades, atletas, promoções e eventos com visual dark neon inspirado na experiência Monster Energy Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
